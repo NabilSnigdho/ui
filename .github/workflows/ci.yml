@@ -22,7 +22,7 @@ jobs:
       # dist/client/, served at the root of ui.nabilsnigdho.dev.
       - run: vp build
       - if: github.event_name == 'push'
-        uses: actions/upload-pages-artifact@v5.0.0
+        uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: dist/client
 
